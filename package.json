@@ -1,0 +1,17 @@
+{
+  "name": "danny_diaz_aa5_ev01",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+  "start": "node app.js"
+},
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "express": "^4.17.1",
+    "mongoose": "^5.13.23",
+    "nodemon": "^3.1.11"
+  }
+}
